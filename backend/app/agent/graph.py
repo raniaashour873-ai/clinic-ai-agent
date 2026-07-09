@@ -1,4 +1,3 @@
-# backend/app/agent/graph.py
 
 from langgraph.graph import StateGraph, END
 from langgraph.prebuilt import ToolNode
